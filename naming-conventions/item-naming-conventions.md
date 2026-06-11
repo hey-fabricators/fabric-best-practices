@@ -1,17 +1,8 @@
-<table>
-<tr>
-<td>
+<p align="center">
+  <img src="../assets/hey-fabricators-logo.png" width="120" alt="Hey Fabricators logo">
+</p>
 
 # Fabric Item Naming Conventions
-
-</td>
-<td width="150" align="right">
-
-<img src="../assets/hey-fabricators-logo.png" width="140" alt="Hey Fabricators logo">
-
-</td>
-</tr>
-</table>
 
 This page is a living reference for naming things in Microsoft Fabric. Fabric changes constantly — items get renamed, new item types turn up, and entirely new workloads get introduced from time to time. "Artifacts" became "items" along the way too. Rather than write something that goes stale in a year, this is a reference page we intend to keep editing as Fabric evolves.
 

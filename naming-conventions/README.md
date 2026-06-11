@@ -1,17 +1,8 @@
-<table>
-<tr>
-<td>
+<p align="center">
+  <img src="../assets/hey-fabricators-logo.png" width="120" alt="Hey Fabricators logo">
+</p>
 
 # Naming Conventions
-
-</td>
-<td width="150" align="right">
-
-<img src="../assets/hey-fabricators-logo.png" width="140" alt="Hey Fabricators logo">
-
-</td>
-</tr>
-</table>
 
 Conventions for naming things consistently across a Fabric estate. Pick a convention, write it down, and stick to it — the value comes from consistency, not from any particular set of abbreviations.
 

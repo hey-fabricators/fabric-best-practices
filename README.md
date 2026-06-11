@@ -1,17 +1,8 @@
-<table>
-<tr>
-<td>
+<p align="center">
+  <img src="assets/hey-fabricators-logo.png" width="120" alt="Hey Fabricators logo">
+</p>
 
 # Fabric Best Practices
-
-</td>
-<td width="150" align="right">
-
-<img src="assets/hey-fabricators-logo.png" width="140" alt="Hey Fabricators logo">
-
-</td>
-</tr>
-</table>
 
 Hey Fabricators! Welcome to the place where we like to talk about all things Microsoft Fabric.
 
